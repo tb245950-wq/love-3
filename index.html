@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="A little scrapbook filled with love and memories.">
+
+    <meta name="theme-color" content="#F5EBDD">
+
+    <title>Our Little Scrapbook</title>
+
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="navbar__brand">
+                Our Scrapbook <span>&hearts;</span>
+            </a>
+
+            <button
+                class="navbar__toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navbar-menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul id="navbar-menu" class="navbar__menu">
+                <li>
+                    <a href="#home" class="navbar__link">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#journey" class="navbar__link">
+                        Journey
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#memories" class="navbar__link">
+                        Memories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#letter" class="navbar__link">
+                        Letter
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero__container container">
+
+                <div class="hero__content">
+
+                    <p class="hero__eyebrow">
+                        Est. Our Love Story
+                    </p>
+
+                    <h1 class="hero__title">
+                        Every little<br>
+                        moment<br>
+                        <em>with you.</em>
+                    </h1>
+
+                    <p class="hero__description">
+                        Of all the stories in the world,
+                        ours will always be my favorite.
+                        This little scrapbook is a piece
+                        of my heart, made just for you.
+                    </p>
+
+                    <a href="#journey" class="button button--primary">
+                        Open our story
+                        <span aria-hidden="true">&hearts;</span>
+                    </a>
+
+                    <p class="hero__signature">
+                        With all my love,
+                        <span data-author>Someone who loves you.</span>
+                    </p>
+
+                </div>
+
+                <!-- Polaroid Composition -->
+                <div class="hero__visual">
+
+                    <span
+                        class="hero__decoration hero__decoration--heart"
+                        aria-hidden="true"
+                    >
+                        &#9825;
+                    </span>
+
+                    <figure class="polaroid polaroid--first">
+
+                        <div class="polaroid__tape"></div>
+
+                        <div class="polaroid__image">
+                            <img
+                                src="./assets/images/memories/my-favorit-person.jpeg"
+                                alt="My Favorit Person"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <figcaption class="polaroid__caption">
+                            Our first hello.
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="polaroid polaroid--second">
+
+                        <div class="polaroid__tape"></div>
+
+                        <div class="polaroid__image">
+                            <img
+                            src="./assets/images/memories/my-girl.jpeg"
+                            alt="Our First Memory Together"
+                            decoding="async"
+                            >
+                        </div>
+
+                        <figcaption class="polaroid__caption">
+                            My favorite person.
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="hero__handwriting">
+                        Forever &amp; always.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Future Sections -->
+        <section id="journey" class="chapter container">
+            <p class="chapter__number">Chapter 01</p>
+            <h2>Our Journey</h2>
+            <p>Every beautiful story has a beginning.</p>
+        </section>
+
+        <section id="memories" class="chapter container">
+            <p class="chapter__number">Chapter 02</p>
+            <h2>Our Memories</h2>
+            <p>Little moments worth keeping forever.</p>
+        </section>
+
+        <section id="letter" class="chapter container">
+            <p class="chapter__number">Chapter 03</p>
+            <h2>A Letter for You</h2>
+            <p>Everything my heart wants to say.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with love, just for you. &hearts;</p>
+            <small>Our Little Scrapbook</small>
+        </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

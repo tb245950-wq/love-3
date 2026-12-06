@@ -1,0 +1,30 @@
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero--ready .hero__content {
+    animation: fade-up 800ms ease both;
+}
+
+.hero--ready .hero__visual {
+    animation: fade-up 1000ms ease 200ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
